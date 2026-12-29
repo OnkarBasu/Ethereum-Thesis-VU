@@ -1,0 +1,43 @@
+name: Publish dashboard
+
+# Serves docs/ via GitHub Pages. Runs after a successful data update so the
+# live site always reflects the newest committed aggregates.
+#
+# Only docs/ is uploaded. data/raw is gitignored and never reaches the
+# artifact, so no IP address can be served.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+  workflow_run:
+    workflows: ['Daily update', 'Weekly retrain']
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    # After a data run, publish only if that run succeeded.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v4
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deployment
+        uses: actions/deploy-pages@v4

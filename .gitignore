@@ -1,0 +1,30 @@
+# ---------------------------------------------------------------
+# PRIVACY: raw snapshots contain IP addresses (personal data under
+# GDPR). They are regenerated from upstream on demand and must NEVER
+# be committed. Everything the dashboard publishes is an aggregate
+# count produced by enrich.py.
+# ---------------------------------------------------------------
+data/raw/
+*.ip.csv
+
+# MaxMind GeoLite2 databases: the licence forbids redistribution.
+# Downloaded at runtime from a MAXMIND_LICENSE_KEY secret.
+geodata/
+
+# Upstream bare clone (multi-GB, backfill only)
+.cache/
+
+# Trained models ARE committed (about 4.8 MB for all 36). The daily job must
+# be able to score without retraining, and an Actions cache can be evicted --
+# which would silently stop the live forecasts. Git deltas these fine.
+
+logs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.tmp
+
+# Local run artefacts
+logs.log
+catboost_info/

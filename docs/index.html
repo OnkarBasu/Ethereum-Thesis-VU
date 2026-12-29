@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ethereum Network Decentralization Dashboard</title>
+<meta name="description" content="Daily concentration metrics and forecasts for Ethereum's discovery network at country, ASN and operator level.">
+<link rel="stylesheet" href="css/app.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>&#9671;</text></svg>">
+</head>
+<body class="viz-root">
+<div class="wrap">
+
+  <header class="top">
+    <h1>Ethereum Network Decentralization</h1>
+    <div style="margin-left:auto;display:flex;gap:8px">
+      <button class="ghost" id="table-toggle" aria-pressed="false">Table view</button>
+      <button class="ghost" id="theme-toggle" aria-label="Toggle dark mode">&#9680;</button>
+    </div>
+  </header>
+  <p class="subtitle" id="subtitle">Loading&hellip;</p>
+
+  <div class="statusbar" id="statusbar"></div>
+
+  <!-- ===================== headline ===================== -->
+  <section>
+    <h2>At a glance</h2>
+    <p class="hint">How few entities it would take to hold half the network, and how
+       large the biggest single holders are. The 50% counts are for the latest day;
+       the largest shares are averaged over the last 30 days.</p>
+    <div class="grid g5" id="headline"></div>
+  </section>
+
+  <!-- ===================== KPIs ===================== -->
+  <section>
+    <h2>Concentration metrics today</h2>
+    <p class="hint">Each tile shows the latest daily value and its change over 30 days.
+       A rise in HHI or Gini means concentration increased; a fall in entropy or the
+       Nakamoto coefficient means the same thing.</p>
+    <div id="kpis"></div>
+  </section>
+
+  <!-- ===================== outlook ===================== -->
+  <section>
+    <h2>What the models expect next</h2>
+    <p class="hint">The live forecast from the most recent complete day, at all three
+       levels. Each prediction comes from the single best regressor for that
+       metric&ndash;horizon pair, chosen on a chronological holdout. The range in the
+       tooltip is that model&rsquo;s own typical error, not a statistical confidence
+       interval.</p>
+    <div class="grid g3" id="outlook-verdicts"></div>
+    <div class="card" style="margin-top:14px">
+      <h3>Predicted values</h3>
+      <p class="sub" id="outlook-sub">Hover any forecast for its error range, model
+         and na&iuml;ve comparison.</p>
+      <div id="outlook-table"></div>
+      <p class="sub" id="outlook-note" style="margin:11px 0 0"></p>
+    </div>
+  </section>
+
+  <!-- ===================== EDA ===================== -->
+  <section>
+    <h2>Who holds the network</h2>
+    <p class="hint">Shares over the last 30 days, at all three levels. A
+       &ldquo;node-day&rdquo; is one node on one day, so 30 days of ~1,000 nodes is
+       ~30,000 node-days.</p>
+    <div class="grid g3" id="eda-tops"></div>
+  </section>
+
+  <section>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Share by company</h3>
+        <p class="sub" id="comp-provider-sub">The five largest operators against everyone else.</p>
+        <div id="comp-provider"></div>
+      </div>
+      <div class="card">
+        <h3>Share by hosting type</h3>
+        <p class="sub">Provider category, keyword-classified from the AS organisation name.
+           &ldquo;Unknown&rdquo; is shown, not redistributed.</p>
+        <div id="comp-category"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== map ===================== -->
+  <section>
+    <h2>Where the nodes are</h2>
+    <p class="hint">Each country shaded by its share of node-days over the last 30 days.
+       Aggregate counts only; no node is placed on the map.</p>
+    <div class="card">
+      <div class="mapwrap">
+        <div class="chartbox" id="worldmap"></div>
+        <div id="map-table"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="card">
+      <h3>Country &times; operator</h3>
+      <p class="sub">Each cell is that operator's share of that country's nodes.
+         Reading across a row shows how much of an apparently independent
+         jurisdiction sits with a single company.</p>
+      <div class="chartbox" id="heatmap"></div>
+      <div class="hm-scale">
+        <span>0%</span><span class="bar"></span><span>max</span>
+      </div>
+      <p class="sub" id="heatmap-note" style="margin:11px 0 0"></p>
+    </div>
+  </section>
+
+  <!-- ===================== trends ===================== -->
+  <section>
+    <h2>How it is changing</h2>
+    <p class="hint">Weekly share of today&rsquo;s five largest countries and companies
+       across the whole history. The dashed line marks the 2026-08-20 change in which
+       nodes upstream publishes; levels either side of it are not directly comparable.</p>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Top 5 countries, share over time</h3>
+        <p class="sub">Mean daily share per week, % of nodes.</p>
+        <div id="trend-country"></div>
+      </div>
+      <div class="card">
+        <h3>Top 5 companies, share over time</h3>
+        <p class="sub">Mean daily share per week, % of nodes.</p>
+        <div id="trend-provider"></div>
+      </div>
+      <div class="card span-all">
+        <h3>Network size</h3>
+        <p class="sub" id="size-sub">Valid public-IPv4 nodes in the upstream list each day,
+           before the 1,000-node cap. Upstream shrank its list from 3,000 to 1,000 records
+           in August 2026, so this is the list size, not a census of the network.</p>
+        <div class="chartbox" id="size-chart"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== level control ===================== -->
+  <section>
+    <div class="controls">
+      <label>Infrastructure level</label>
+      <span id="level-picker" style="display:flex;gap:6px"></span>
+      <span class="sep"></span>
+      <label>History</label>
+      <span id="range-picker" style="display:flex;gap:6px"></span>
+    </div>
+    <h2>Metric history</h2>
+    <p class="hint">One chart per metric, each on its own scale. Hover for exact values.</p>
+    <div class="grid g2" id="history"></div>
+    <div class="card" style="margin-top:14px">
+      <h3>Lorenz curves, latest day</h3>
+      <p class="sub" id="lorenz-sub">The further a curve sags below the diagonal, the more
+         unequal that level is.</p>
+      <div class="legend" id="lorenz-legend"></div>
+      <div class="chartbox" id="lorenz"></div>
+    </div>
+  </section>
+
+  <!-- ===================== forecasts ===================== -->
+  <section>
+    <h2>Forecasts</h2>
+    <p class="hint">PyCaret sweeps ~20 regressors per cell under expanding-window
+       cross-validation and keeps the best by MAPE. Each model sees 16 predictors &mdash;
+       its own level's four metrics at lags of 1, 7, 14 and 30 days &mdash; and no
+       exogenous inputs. <strong>Skill</strong> is the share of the na&iuml;ve
+       carry-forward error removed; a negative value means the model is worse than
+       assuming nothing changes. Rows tagged <span class="tag">provisional</span>
+       were tested on a holdout shorter than two horizon lengths, so their error
+       estimate is thin &mdash; consecutive 30-day forecasts share nearly all of
+       their input, so 14 holdout days is far less evidence than 14 independent
+       days would be.</p>
+    <div class="card" style="margin-bottom:14px">
+      <h3>Holdout performance</h3>
+      <p class="sub">Chronological 20% holdout, never shuffled.</p>
+      <div id="forecast-table"></div>
+    </div>
+    <div class="grid g2" id="forecast-charts"></div>
+  </section>
+
+  <!-- ===================== drift ===================== -->
+  <section>
+    <h2>Drift</h2>
+    <p class="hint">Whether the models still describe the network they were fitted to.</p>
+    <div class="grid g2" id="drift"></div>
+  </section>
+
+  <footer class="foot">
+    <p><strong>Method.</strong> One snapshot per UTC day is taken from the last commit
+       of <code>ethereum/discv4-dns-lists</code> that day. ENRs are RLP-decoded to
+       recover public IPv4 endpoints, which are geolocated with MaxMind GeoLite2 and
+       then discarded. A fixed cap of 1,000 nodes per day is applied after sorting by
+       node id, so every day is a comparable deterministic subsample.</p>
+    <p><strong>Limitations.</strong> The published list is itself a sample of the
+       discovery network, not a census, and upstream reduced it from 3,000 to 1,000
+       records in August 2026. Metric <em>levels</em> therefore depend on the cap;
+       trends are comparable because the cap is held constant. Node counts reflect
+       reachable discovery records, not validators or stake.</p>
+    <p><strong>Privacy.</strong> This site publishes aggregate counts only. No IP
+       addresses, no per-node records and no individual locations are included in any
+       file served here.</p>
+  </footer>
+</div>
+
+<script type="module" src="js/app.js"></script>
+<noscript><p style="padding:20px">This dashboard needs JavaScript to render its charts.
+  The underlying data is published as CSV in the repository's <code>data/agg/</code> folder.</p></noscript>
+</body>
+</html>

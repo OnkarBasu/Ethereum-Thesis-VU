@@ -1,0 +1,84 @@
+name: Weekly retrain
+
+# Re-runs the full PyCaret sweep across all 36 cells
+# (3 levels x 4 metrics x 3 horizons) and republishes the results.
+#
+# Separate from daily.yml because it is slow and because retraining daily
+# would make "the selected algorithm changed" meaningless as a drift signal.
+
+on:
+  schedule:
+    - cron: '40 3 * * 0'        # Sundays, 03:40 UTC
+  workflow_dispatch:
+    inputs:
+      level:
+        description: 'Limit to one level (country|asn|provider); blank = all'
+        required: false
+        default: ''
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  retrain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Rebuild features from committed aggregates
+        run: |
+          python scripts/metrics.py
+          python scripts/features.py
+
+      - name: Train
+        run: |
+          if [ -n "${{ github.event.inputs.level }}" ]; then
+            python scripts/train.py --level "${{ github.event.inputs.level }}"
+          else
+            python scripts/train.py
+          fi
+
+      - name: Score and export
+        run: |
+          python scripts/forecast.py
+          python scripts/export.py
+
+      # A JS error leaves the published page blank while every file still
+      # returns HTTP 200, so the data gate alone cannot catch it. This executes
+      # every renderer against the freshly exported JSON and fails if any panel
+      # comes back empty.
+      - name: Smoke-test the dashboard render
+        run: node scripts/smoke_render.mjs .
+
+      - name: Verify no personal data is being published
+        run: |
+          if grep -rEq '\b([0-9]{1,3}\.){3}[0-9]{1,3}\b' docs/data/ data/agg/; then
+            echo "::error::An IP-shaped string was found in publishable output."
+            exit 1
+          fi
+
+      - name: Commit
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/agg docs/data models
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Weekly retrain: $(date -u +%Y-%m-%d)"
+            git push
+          fi

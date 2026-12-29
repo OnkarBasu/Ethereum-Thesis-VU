@@ -1,0 +1,7 @@
+# Pinned: PyCaret writes version-locked pickles, so the daily scoring job
+# breaks if these move underneath it.
+pandas==2.1.4
+numpy==1.26.4
+maxminddb==3.3.0
+pycaret==3.3.2
+scikit-learn==1.4.2
