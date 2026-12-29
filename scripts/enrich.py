@@ -277,8 +277,22 @@ def main():
 
     raw_files = sorted(glob.glob(os.path.join(RAW_DIR, "*.csv")))
     if not raw_files:
-        print(f"No raw snapshots in {RAW_DIR}. Run extract_nodes.py first.",
-              file=sys.stderr)
+        # data/raw is gitignored, so a CI checkout always starts with it empty
+        # and extract_nodes.py only writes days that are genuinely new. On any
+        # day when upstream has published nothing since the last run -- which
+        # is ordinary, not exceptional -- there is simply nothing to enrich,
+        # and the rest of the pipeline must still run off the committed
+        # aggregates. Failing here turned a quiet day into a red build and
+        # blocked the deploy.
+        #
+        # A store that has never been built is a different matter: that means
+        # the backfill never ran, and continuing would publish an empty site.
+        if all(aggstore.exists(counts_table(lvl)) for lvl in LEVELS):
+            print(f"No new raw snapshots in {RAW_DIR}; the aggregate store is "
+                  f"already populated, so there is nothing to enrich.")
+            return 0
+        print(f"No raw snapshots in {RAW_DIR} and no aggregate store to fall "
+              f"back on. Run extract_nodes.py first.", file=sys.stderr)
         return 1
 
     if args.date:
