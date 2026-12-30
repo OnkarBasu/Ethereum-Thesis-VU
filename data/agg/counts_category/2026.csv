@@ -1773,3 +1773,7 @@ snapshot_date,entity,label,count
 2026-12-28,isp,isp,209
 2026-12-28,cloud,cloud,138
 2026-12-28,university,university,1
+2026-12-29,datacenter,datacenter,350
+2026-12-29,unknown,unknown,320
+2026-12-29,isp,isp,188
+2026-12-29,cloud,cloud,139
