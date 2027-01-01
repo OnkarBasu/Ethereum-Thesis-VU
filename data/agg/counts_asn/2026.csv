@@ -72834,3 +72834,264 @@ snapshot_date,entity,label,count
 2026-12-30,AS9443,Vocus Retail,1
 2026-12-30,AS9507,NextHop Pty Ltd,1
 2026-12-30,AS9526,KOSCOM,1
+2026-12-31,AS16276,OVH SAS,147
+2026-12-31,AS24940,Hetzner Online GmbH,120
+2026-12-31,AS46475,"Limestone Networks, Inc.",34
+2026-12-31,AS16509,"Amazon.com, Inc.",32
+2026-12-31,AS20326,TeraSwitch Networks Inc.,31
+2026-12-31,AS7922,"Comcast Cable Communications, LLC",25
+2026-12-31,AS701,Verizon Business,24
+2026-12-31,AS395201,Allnodes Inc,23
+2026-12-31,AS29802,"HIVELOCITY, Inc.",22
+2026-12-31,AS197540,netcup GmbH,19
+2026-12-31,AS7018,"AT&T Enterprises, LLC",18
+2026-12-31,AS31898,Oracle Corporation,13
+2026-12-31,AS396356,Latitude.sh,12
+2026-12-31,AS14618,"Amazon.com, Inc.",11
+2026-12-31,AS3215,Orange,11
+2026-12-31,AS209,"CenturyLink Communications, LLC",8
+2026-12-31,AS29066,velia.net Internetdienste GmbH,8
+2026-12-31,AS12322,Free SAS,7
+2026-12-31,AS14061,"DigitalOcean, LLC",7
+2026-12-31,AS19318,"Interserver, Inc",7
+2026-12-31,AS3320,Deutsche Telekom AG,7
+2026-12-31,AS396982,Google LLC,6
+2026-12-31,AS51167,Contabo GmbH,6
+2026-12-31,AS812,Rogers Communications Canada Inc.,6
+2026-12-31,AS20001,Charter Communications Inc,5
+2026-12-31,AS20473,"The Constant Company, LLC",5
+2026-12-31,AS22773,Cox Communications Inc.,5
+2026-12-31,AS262287,Latitude.sh LTDA,5
+2026-12-31,AS28753,Leaseweb Deutschland GmbH,5
+2026-12-31,AS3209,Vodafone GmbH,5
+2026-12-31,AS3352,Telefonica De Espana S.a.u.,5
+2026-12-31,AS4766,Korea Telecom,5
+2026-12-31,AS5089,Virgin Media,5
+2026-12-31,AS577,Bell Canada,5
+2026-12-31,AS60068,Datacamp Limited,5
+2026-12-31,AS12353,Vodafone Portugal - Communicacoes Pessoais S.A.,4
+2026-12-31,AS13030,Init7 (Switzerland) Ltd.,4
+2026-12-31,AS16591,Google Fiber Inc.,4
+2026-12-31,AS18450,"WebNX, Inc.",4
+2026-12-31,AS20115,Charter Communications LLC,4
+2026-12-31,AS212980,UAB Atlantis Capital,4
+2026-12-31,AS3462,Data Communication Business Group,4
+2026-12-31,AS45102,"Alibaba (US) Technology Co., Ltd.",4
+2026-12-31,AS5410,Bouygues Telecom SA,4
+2026-12-31,AS59642,UAB Cherry Servers,4
+2026-12-31,AS1136,KPN B.V.,3
+2026-12-31,AS11878,"tzulo, inc.",3
+2026-12-31,AS12874,Fastweb,3
+2026-12-31,AS12876,Scaleway SAS,3
+2026-12-31,AS132203,"Tencent Building, Kejizhongyi Avenue",3
+2026-12-31,AS13767,"DataBank Holdings, Ltd.",3
+2026-12-31,AS27424,"Lucky Friday Labs, LLC",3
+2026-12-31,AS2856,British Telecommunications Limited,3
+2026-12-31,AS397423,Tier.Net Technologies LLC,3
+2026-12-31,AS40021,Contabo Inc.,3
+2026-12-31,AS4134,Chinanet,3
+2026-12-31,AS46375,Sonic Telecom LLC,3
+2026-12-31,AS4760,HKT Limited,3
+2026-12-31,AS4764,Aussie Broadband,3
+2026-12-31,AS5650,"Frontier Communications of America, Inc.",3
+2026-12-31,AS57269,Digi Spain Telecom S.A,3
+2026-12-31,AS6128,Cablevision Systems Corp.,3
+2026-12-31,AS6327,Shaw Communications,3
+2026-12-31,AS6730,Sunrise GmbH,3
+2026-12-31,AS7979,"Servers.com, Inc.",3
+2026-12-31,AS852,TELUS Communications Inc.,3
+2026-12-31,AS8758,Iway AG,3
+2026-12-31,AS10796,Charter Communications Inc,2
+2026-12-31,AS11232,Midcontinent Communications,2
+2026-12-31,AS11427,Charter Communications Inc,2
+2026-12-31,AS13037,Zen Internet Ltd,2
+2026-12-31,AS142002,Scloud Pte Ltd,2
+2026-12-31,AS150436,Byteplus Pte. Ltd.,2
+2026-12-31,AS15169,Google LLC,2
+2026-12-31,AS15557,Societe Francaise Du Radiotelephone - SFR SA,2
+2026-12-31,AS15796,Salt Mobile SA,2
+2026-12-31,AS15802,Emirates Integrated Telecommunications Company PJSC,2
+2026-12-31,AS1759,Telia Finland Oyj,2
+2026-12-31,AS200871,RockawayX Infra s.r.o.,2
+2026-12-31,AS201814,MEVSPACE sp. z o.o.,2
+2026-12-31,AS205544,Leaseweb UK Limited,2
+2026-12-31,AS212238,Datacamp Limited,2
+2026-12-31,AS216444,UAB Cherry Servers,2
+2026-12-31,AS2516,KDDI CORPORATION,2
+2026-12-31,AS2527,Sony Network Communications Inc.,2
+2026-12-31,AS29695,Lyse Tele,2
+2026-12-31,AS30176,Priority Colo Inc,2
+2026-12-31,AS3243,Servicos De Comunicacoes E Multimedia S.A.,2
+2026-12-31,AS32475,Internap Holding LLC,2
+2026-12-31,AS3303,Bluewin,2
+2026-12-31,AS33363,"Charter Communications, Inc",2
+2026-12-31,AS34989,ServeTheWorld AS,2
+2026-12-31,AS4181,TDS TELECOM,2
+2026-12-31,AS43350,NForce Entertainment B.V.,2
+2026-12-31,AS45671,Wholesale Services Provider,2
+2026-12-31,AS46873,Host Color,2
+2026-12-31,AS6079,RCN,2
+2026-12-31,AS8445,"SALZBURG AG fur Energie, Verkehr und Telekommunikation",2
+2026-12-31,AS8560,IONOS SE,2
+2026-12-31,AS8881,1&1 Versatel GmbH,2
+2026-12-31,AS8899,inexio Informationstechnologie und Telekommunikation Gmbh,2
+2026-12-31,AS9198,JSC Kazakhtelecom,2
+2026-12-31,AS9286,KINX,2
+2026-12-31,AS9506,Singtel Fibre Broadband,2
+2026-12-31,AS10143,Exetel Pty Ltd,1
+2026-12-31,AS11090,"Matanuska Telecom Association, Incorporated",1
+2026-12-31,AS11426,Charter Communications Inc,1
+2026-12-31,AS11664,Techtel LMDS Comunicaciones Interactivas S.A.,1
+2026-12-31,AS11776,Breezeline,1
+2026-12-31,AS12083,WideOpenWest Finance LLC,1
+2026-12-31,AS12271,Charter Communications Inc,1
+2026-12-31,AS12389,Rostelecom,1
+2026-12-31,AS12400,Partner Communications Ltd.,1
+2026-12-31,AS12414,Solcon Internetdiensten B.V.,1
+2026-12-31,AS12430,Vodafone Spain,1
+2026-12-31,AS12479,Orange Espagne SA,1
+2026-12-31,AS12578,SIA Tet,1
+2026-12-31,AS12849,Hot-Net internet services Ltd.,1
+2026-12-31,AS13036,T-Mobile Czech Republic a.s.,1
+2026-12-31,AS13285,Telecomms Remainco Limited,1
+2026-12-31,AS133206,DGTEK PTY LTD,1
+2026-12-31,AS135600,Whiz Communications Pte Ltd,1
+2026-12-31,AS135629,Ningxia West Cloud Data Technology Co.Ltd.,1
+2026-12-31,AS136258,"BrainStorm Network, Inc",1
+2026-12-31,AS136907,HUAWEI CLOUDS,1
+2026-12-31,AS1403,EBOX,1
+2026-12-31,AS14593,Space Exploration Technologies Corporation,1
+2026-12-31,AS14638,Liberty Communications of Puerto Rico LLC,1
+2026-12-31,AS15108,Allo Communications LLC,1
+2026-12-31,AS15502,Vodafone Ireland Limited,1
+2026-12-31,AS15830,Equinix (EMEA) Acquisition Enterprises B.V.,1
+2026-12-31,AS16019,Vodafone Czech Republic a.s.,1
+2026-12-31,AS16086,DNA Oyj,1
+2026-12-31,AS16125,UAB Cherry Servers,1
+2026-12-31,AS16202,Tele Columbus AG,1
+2026-12-31,AS174,"Cogent Communications, LLC",1
+2026-12-31,AS17705,InSPire Net Ltd,1
+2026-12-31,AS17858,LG POWERCOMM,1
+2026-12-31,AS18106,Viewqwest Pte Ltd,1
+2026-12-31,AS18403,FPT Telecom Company,1
+2026-12-31,AS18530,"Isomedia, Inc.",1
+2026-12-31,AS19165,Webpass Inc.,1
+2026-12-31,AS198570,Stadtnetz Bamberg Gesellschaft fuer Telekommunikation mbH,1
+2026-12-31,AS19901,Brightspeed,1
+2026-12-31,AS199478,Radiocable Ingenieros S.l.,1
+2026-12-31,AS199524,G-Core Labs S.A.,1
+2026-12-31,AS20055,Wholesail networks LLC,1
+2026-12-31,AS201265,ANAFRA a.s.,1
+2026-12-31,AS201838,Community Fibre Limited,1
+2026-12-31,AS202425,IP Volume inc,1
+2026-12-31,AS202613,Aruba S.p.A.,1
+2026-12-31,AS204770,UAB Cherry Servers,1
+2026-12-31,AS205168,MAXNETWORK s.r.o.,1
+2026-12-31,AS206264,Amarutu Technology Ltd,1
+2026-12-31,AS20712,Andrews & Arnold Ltd,1
+2026-12-31,AS207143,hosttech GmbH,1
+2026-12-31,AS2116,Globalconnect As,1
+2026-12-31,AS213230,Hetzner Online GmbH,1
+2026-12-31,AS213896,UAB Cherry Servers,1
+2026-12-31,AS21413,Envia Tel GmbH,1
+2026-12-31,AS214159,UAB Cherry Servers,1
+2026-12-31,AS214996,netcup GmbH,1
+2026-12-31,AS215120,Evolus IT Solutions GmbH,1
+2026-12-31,AS21859,Zenlayer Inc,1
+2026-12-31,AS21921,New Hope Telephone Cooperative,1
+2026-12-31,AS22516,Charter Communications LLC,1
+2026-12-31,AS22612,"Namecheap, Inc.",1
+2026-12-31,AS23655,2degrees Networks Limited,1
+2026-12-31,AS23889,Mauritius Telecom Ltd,1
+2026-12-31,AS23959,Owl Limited,1
+2026-12-31,AS24560,"Bharti Airtel Ltd., Telemedia Services",1
+2026-12-31,AS2519,ARTERIA Networks Corporation,1
+2026-12-31,AS25255,Hutchison Drei Austria GmbH,1
+2026-12-31,AS25369,Hydra Communications Ltd,1
+2026-12-31,AS25400,Telia Norge AS,1
+2026-12-31,AS26599,TELEFONICA BRASIL S.A,1
+2026-12-31,AS26666,"Interserver, Inc",1
+2026-12-31,AS26832,Rica Web Services,1
+2026-12-31,AS271957,SOMOS NETWORKS COLOMBIA S.A.S. BIC,1
+2026-12-31,AS2860,"Nos Comunicacoes, S.A.",1
+2026-12-31,AS28890,INSYS LLC,1
+2026-12-31,AS29208,"Quantcom, a.s.",1
+2026-12-31,AS32329,"Another Corporate ISP, LLC",1
+2026-12-31,AS33185,Hive Data Center Inc.,1
+2026-12-31,AS3329,Vodafone-panafon Hellenic Telecommunications Company SA,1
+2026-12-31,AS3356,"Level 3 Parent, LLC",1
+2026-12-31,AS33604,Burlington Telecom,1
+2026-12-31,AS34779,"T-2, d.o.o.",1
+2026-12-31,AS35600,Vedege SAS,1
+2026-12-31,AS36352,HostPapa,1
+2026-12-31,AS393552,Longmont Power & Communications,1
+2026-12-31,AS394056,BIF IV,1
+2026-12-31,AS395839,HOSTKEY,1
+2026-12-31,AS396097,"Sail Internet, Inc.",1
+2026-12-31,AS397504,ecoLINK,1
+2026-12-31,AS398779,"Ace Host, LLC",1
+2026-12-31,AS398816,Flume,1
+2026-12-31,AS399559,Alpine Communications L.C.,1
+2026-12-31,AS40029,Novus Entertainment Inc.,1
+2026-12-31,AS400521,Omni Fiber,1
+2026-12-31,AS401652,"FOREVER BUCKET, INC.",1
+2026-12-31,AS40663,IncogNet LLC,1
+2026-12-31,AS42610,Rostelecom,1
+2026-12-31,AS43641,SOLLUTIUM EU Sp z.o.o.,1
+2026-12-31,AS44677,MTS PJSC,1
+2026-12-31,AS44901,Belcloud LTD,1
+2026-12-31,AS45899,VNPT Corp,1
+2026-12-31,AS46844,Sharktech,1
+2026-12-31,AS4685,Asahi Net,1
+2026-12-31,AS47377,Orange Belgium SA,1
+2026-12-31,AS47638,Cadence Networks Ltd,1
+2026-12-31,AS4804,Microplex PTY LTD,1
+2026-12-31,AS49121,"Infinity Telecom, s.r.o.",1
+2026-12-31,AS49808,Energie AG Oberoesterreich Services und Digital Solutions GmbH,1
+2026-12-31,AS49981,WorldStream B.V.,1
+2026-12-31,AS50266,Odido Netherlands B.V.,1
+2026-12-31,AS50340,JSC Selectel,1
+2026-12-31,AS51819,JSC ER-Telecom Holding,1
+2026-12-31,AS51873,Arcade Solutions AG,1
+2026-12-31,AS53755,Input Output Flood LLC,1
+2026-12-31,AS53767,iCastCenter,1
+2026-12-31,AS5378,Vodafone Limited,1
+2026-12-31,AS5384,Emirates Telecommunications Group Company (etisalat Group) Pjsc,1
+2026-12-31,AS55430,Starhub Ltd,1
+2026-12-31,AS5607,Sky UK Limited,1
+2026-12-31,AS5610,"O2 Czech Republic, a.s.",1
+2026-12-31,AS5617,Orange Polska Spolka Akcyjna,1
+2026-12-31,AS56300,MyRepublic Ltd.,1
+2026-12-31,AS56433,LocalNet Ltd.,1
+2026-12-31,AS5645,"TekSavvy Solutions, Inc.",1
+2026-12-31,AS56478,Hyperoptic Ltd,1
+2026-12-31,AS5769,Videotron Ltee,1
+2026-12-31,AS60144,3W Infra B.V.,1
+2026-12-31,AS60377,toob limited,1
+2026-12-31,AS60439,Servernet Internet Limited,1
+2026-12-31,AS61272,UAB Bacloud,1
+2026-12-31,AS62887,"WhiteSky Communications, LLC.",1
+2026-12-31,AS63023,GTHost,1
+2026-12-31,AS6848,Telenet BV,1
+2026-12-31,AS7029,Windstream Communications LLC,1
+2026-12-31,AS719,Elisa Oyj,1
+2026-12-31,AS7303,Telecom Argentina S.A.,1
+2026-12-31,AS7506,"GMO Internet, Inc.",1
+2026-12-31,AS7545,TPG Telecom Limited,1
+2026-12-31,AS7795,"LUMOS Networks, Inc.",1
+2026-12-31,AS7992,Cogeco Connexion Inc.,1
+2026-12-31,AS8151,UNINET,1
+2026-12-31,AS8400,TELEKOM SRBIJA a.d.,1
+2026-12-31,AS8434,Telenor Sverige AB,1
+2026-12-31,AS8447,Telekom Austria,1
+2026-12-31,AS8473,Bahnhof AB,1
+2026-12-31,AS8708,Digi Romania S.A.,1
+2026-12-31,AS8767,M-net Telekommunikations GmbH,1
+2026-12-31,AS8866,Vivacom Bulgaria EAD,1
+2026-12-31,AS9009,M247 Europe SRL,1
+2026-12-31,AS9085,SUPERMEDIA Sp.z.o.o.,1
+2026-12-31,AS9121,Turk Telekom,1
+2026-12-31,AS9145,EWE-Tel GmbH,1
+2026-12-31,AS9269,Hong Kong Broadband Network Ltd.,1
+2026-12-31,AS9370,SAKURA Internet Inc.,1
+2026-12-31,AS9443,Vocus Retail,1

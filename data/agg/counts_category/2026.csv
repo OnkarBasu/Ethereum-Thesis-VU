@@ -1781,3 +1781,7 @@ snapshot_date,entity,label,count
 2026-12-30,datacenter,datacenter,353
 2026-12-30,isp,isp,200
 2026-12-30,cloud,cloud,89
+2026-12-31,unknown,unknown,357
+2026-12-31,datacenter,datacenter,356
+2026-12-31,isp,isp,220
+2026-12-31,cloud,cloud,63
