@@ -1,0 +1,6 @@
+snapshot_date,entity,label,count
+2027-01-01,unknown,unknown,367
+2027-01-01,datacenter,datacenter,328
+2027-01-01,isp,isp,226
+2027-01-01,cloud,cloud,71
+2027-01-01,university,university,1

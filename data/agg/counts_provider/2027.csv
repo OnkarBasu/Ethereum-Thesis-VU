@@ -1,0 +1,266 @@
+snapshot_date,entity,label,count
+2027-01-01,OVH SAS,OVH SAS,139
+2027-01-01,Hetzner Online GmbH,Hetzner Online GmbH,112
+2027-01-01,"Amazon.com, Inc.","Amazon.com, Inc.",39
+2027-01-01,"Limestone Networks, Inc.","Limestone Networks, Inc.",29
+2027-01-01,"Comcast Cable Communications, LLC","Comcast Cable Communications, LLC",26
+2027-01-01,"AT&T Enterprises, LLC","AT&T Enterprises, LLC",25
+2027-01-01,TeraSwitch Networks Inc.,TeraSwitch Networks Inc.,25
+2027-01-01,Verizon Business,Verizon Business,24
+2027-01-01,netcup GmbH,netcup GmbH,22
+2027-01-01,"HIVELOCITY, Inc.","HIVELOCITY, Inc.",21
+2027-01-01,Allnodes Inc,Allnodes Inc,19
+2027-01-01,Oracle Corporation,Oracle Corporation,17
+2027-01-01,Google LLC,Google LLC,16
+2027-01-01,UAB Cherry Servers,UAB Cherry Servers,10
+2027-01-01,"CenturyLink Communications, LLC","CenturyLink Communications, LLC",8
+2027-01-01,Datacamp Limited,Datacamp Limited,8
+2027-01-01,Deutsche Telekom AG,Deutsche Telekom AG,8
+2027-01-01,Orange,Orange,8
+2027-01-01,Charter Communications LLC,Charter Communications LLC,7
+2027-01-01,Latitude.sh,Latitude.sh,7
+2027-01-01,Charter Communications Inc,Charter Communications Inc,6
+2027-01-01,Cox Communications Inc.,Cox Communications Inc.,6
+2027-01-01,"DigitalOcean, LLC","DigitalOcean, LLC",6
+2027-01-01,Free SAS,Free SAS,6
+2027-01-01,"Frontier Communications of America, Inc.","Frontier Communications of America, Inc.",6
+2027-01-01,Google Fiber Inc.,Google Fiber Inc.,6
+2027-01-01,Rogers Communications Canada Inc.,Rogers Communications Canada Inc.,6
+2027-01-01,"WebNX, Inc.","WebNX, Inc.",6
+2027-01-01,"Alibaba (US) Technology Co., Ltd.","Alibaba (US) Technology Co., Ltd.",5
+2027-01-01,Bell Canada,Bell Canada,5
+2027-01-01,"Interserver, Inc","Interserver, Inc",5
+2027-01-01,KPN B.V.,KPN B.V.,5
+2027-01-01,Scloud Pte Ltd,Scloud Pte Ltd,5
+2027-01-01,"Servers.com, Inc.","Servers.com, Inc.",5
+2027-01-01,Sunrise GmbH,Sunrise GmbH,5
+2027-01-01,TELUS Communications Inc.,TELUS Communications Inc.,5
+2027-01-01,Telefonica De Espana S.a.u.,Telefonica De Espana S.a.u.,5
+2027-01-01,"The Constant Company, LLC","The Constant Company, LLC",5
+2027-01-01,Vodafone GmbH,Vodafone GmbH,5
+2027-01-01,Wholesail networks LLC,Wholesail networks LLC,5
+2027-01-01,British Telecommunications Limited,British Telecommunications Limited,4
+2027-01-01,Contabo GmbH,Contabo GmbH,4
+2027-01-01,Digi Romania S.A.,Digi Romania S.A.,4
+2027-01-01,Digi Spain Telecom S.A,Digi Spain Telecom S.A,4
+2027-01-01,Init7 (Switzerland) Ltd.,Init7 (Switzerland) Ltd.,4
+2027-01-01,LG POWERCOMM,LG POWERCOMM,4
+2027-01-01,MEVSPACE sp. z o.o.,MEVSPACE sp. z o.o.,4
+2027-01-01,Shaw Communications,Shaw Communications,4
+2027-01-01,TPG Telecom Limited,TPG Telecom Limited,4
+2027-01-01,velia.net Internetdienste GmbH,velia.net Internetdienste GmbH,4
+2027-01-01,1&1 Versatel GmbH,1&1 Versatel GmbH,3
+2027-01-01,Bahnhof AB,Bahnhof AB,3
+2027-01-01,Data Communication Business Group,Data Communication Business Group,3
+2027-01-01,"DataBank Holdings, Ltd.","DataBank Holdings, Ltd.",3
+2027-01-01,HOSTKEY,HOSTKEY,3
+2027-01-01,Korea Telecom,Korea Telecom,3
+2027-01-01,Odido Netherlands B.V.,Odido Netherlands B.V.,3
+2027-01-01,ServeTheWorld AS,ServeTheWorld AS,3
+2027-01-01,Telecom Argentina S.A.,Telecom Argentina S.A.,3
+2027-01-01,Virgin Media,Virgin Media,3
+2027-01-01,Vodafone Portugal - Communicacoes Pessoais S.A.,Vodafone Portugal - Communicacoes Pessoais S.A.,3
+2027-01-01,23M GmbH,23M GmbH,2
+2027-01-01,A1 Bulgaria EAD,A1 Bulgaria EAD,2
+2027-01-01,"Another Corporate ISP, LLC","Another Corporate ISP, LLC",2
+2027-01-01,Aussie Broadband,Aussie Broadband,2
+2027-01-01,Bluewin,Bluewin,2
+2027-01-01,Chinanet,Chinanet,2
+2027-01-01,Contabo Inc.,Contabo Inc.,2
+2027-01-01,Elisa Oyj,Elisa Oyj,2
+2027-01-01,G-Core Labs S.A.,G-Core Labs S.A.,2
+2027-01-01,GTHost,GTHost,2
+2027-01-01,HKT Limited,HKT Limited,2
+2027-01-01,HUAWEI CLOUDS,HUAWEI CLOUDS,2
+2027-01-01,Hong Kong Broadband Network Ltd.,Hong Kong Broadband Network Ltd.,2
+2027-01-01,Hot-Net internet services Ltd.,Hot-Net internet services Ltd.,2
+2027-01-01,Internap Holding LLC,Internap Holding LLC,2
+2027-01-01,JSC Computing Forces,JSC Computing Forces,2
+2027-01-01,Latitude.sh LTDA,Latitude.sh LTDA,2
+2027-01-01,Leaseweb Deutschland GmbH,Leaseweb Deutschland GmbH,2
+2027-01-01,Leaseweb UK Limited,Leaseweb UK Limited,2
+2027-01-01,"Lucky Friday Labs, LLC","Lucky Friday Labs, LLC",2
+2027-01-01,Lyse Tele,Lyse Tele,2
+2027-01-01,M247 Europe SRL,M247 Europe SRL,2
+2027-01-01,Microsoft Corporation,Microsoft Corporation,2
+2027-01-01,MyRepublic Ltd.,MyRepublic Ltd.,2
+2027-01-01,NForce Entertainment B.V.,NForce Entertainment B.V.,2
+2027-01-01,Nessus GmbH,Nessus GmbH,2
+2027-01-01,Netia SA,Netia SA,2
+2027-01-01,OTEnet S.A.,OTEnet S.A.,2
+2027-01-01,Servicos De Comunicacoes E Multimedia S.A.,Servicos De Comunicacoes E Multimedia S.A.,2
+2027-01-01,Singtel Fibre Broadband,Singtel Fibre Broadband,2
+2027-01-01,Sonic Telecom LLC,Sonic Telecom LLC,2
+2027-01-01,Space Exploration Technologies Corporation,Space Exploration Technologies Corporation,2
+2027-01-01,Superloop,Superloop,2
+2027-01-01,Telenet BV,Telenet BV,2
+2027-01-01,Wave Broadband,Wave Broadband,2
+2027-01-01,Webpass Inc.,Webpass Inc.,2
+2027-01-01,WorldStream B.V.,WorldStream B.V.,2
+2027-01-01,Zen Internet Ltd,Zen Internet Ltd,2
+2027-01-01,2Connect Telecommunications Infrastructure & Network Services Ltd.,2Connect Telecommunications Infrastructure & Network Services Ltd.,1
+2027-01-01,2degrees Networks Limited,2degrees Networks Limited,1
+2027-01-01,A1 Hrvatska d.o.o.,A1 Hrvatska d.o.o.,1
+2027-01-01,ANTIK Telecom s.r.o,ANTIK Telecom s.r.o,1
+2027-01-01,ARTERIA Networks Corporation,ARTERIA Networks Corporation,1
+2027-01-01,Alpine Communications L.C.,Alpine Communications L.C.,1
+2027-01-01,Andrews & Arnold Ltd,Andrews & Arnold Ltd,1
+2027-01-01,Asahi Net,Asahi Net,1
+2027-01-01,BIF IV,BIF IV,1
+2027-01-01,Baytems Holdings Oy,Baytems Holdings Oy,1
+2027-01-01,Bo data ApS,Bo data ApS,1
+2027-01-01,Bouygues Telecom SA,Bouygues Telecom SA,1
+2027-01-01,Bredband2 AB,Bredband2 AB,1
+2027-01-01,CEZNET s.r.o.,CEZNET s.r.o.,1
+2027-01-01,Cadence Networks Ltd,Cadence Networks Ltd,1
+2027-01-01,Cellcom Fixed Line Communication L.P,Cellcom Fixed Line Communication L.P,1
+2027-01-01,"Charter Communications, Inc","Charter Communications, Inc",1
+2027-01-01,"China Mobile Communications Group Co., Ltd.","China Mobile Communications Group Co., Ltd.",1
+2027-01-01,Cincinnati Bell Telephone Company LLC,Cincinnati Bell Telephone Company LLC,1
+2027-01-01,Cogeco Connexion Inc.,Cogeco Connexion Inc.,1
+2027-01-01,"Cogent Communications, LLC","Cogent Communications, LLC",1
+2027-01-01,Companhia de Telecomunicacoes de Macau SARL,Companhia de Telecomunicacoes de Macau SARL,1
+2027-01-01,Compania Dominicana de Telefonos S. A.,Compania Dominicana de Telefonos S. A.,1
+2027-01-01,Cool Ideas Service Provider (Pty) Ltd,Cool Ideas Service Provider (Pty) Ltd,1
+2027-01-01,Cooolbox AD,Cooolbox AD,1
+2027-01-01,Cooperativa Telefonica Pinamar Ltda.,Cooperativa Telefonica Pinamar Ltda.,1
+2027-01-01,Cork Internet Exchange Limited,Cork Internet Exchange Limited,1
+2027-01-01,DELTA Fiber Nederland B.V.,DELTA Fiber Nederland B.V.,1
+2027-01-01,DataWagon LLC,DataWagon LLC,1
+2027-01-01,Deutsche Glasfaser Wholesale GmbH,Deutsche Glasfaser Wholesale GmbH,1
+2027-01-01,EBOX,EBOX,1
+2027-01-01,EDPNET Belgium BV,EDPNET Belgium BV,1
+2027-01-01,EPIC LTD,EPIC LTD,1
+2027-01-01,Ello communications S.A.,Ello communications S.A.,1
+2027-01-01,Energie AG Oberoesterreich Services und Digital Solutions GmbH,Energie AG Oberoesterreich Services und Digital Solutions GmbH,1
+2027-01-01,Envia Tel GmbH,Envia Tel GmbH,1
+2027-01-01,Enzu Inc,Enzu Inc,1
+2027-01-01,Eurofiber Nederland BV,Eurofiber Nederland BV,1
+2027-01-01,Evolus IT Solutions GmbH,Evolus IT Solutions GmbH,1
+2027-01-01,Exetel Pty Ltd,Exetel Pty Ltd,1
+2027-01-01,Ezee Fiber,Ezee Fiber,1
+2027-01-01,"FOREVER BUCKET, INC.","FOREVER BUCKET, INC.",1
+2027-01-01,FPT Telecom Company,FPT Telecom Company,1
+2027-01-01,Fastweb,Fastweb,1
+2027-01-01,Fidium,Fidium,1
+2027-01-01,FranTech Solutions,FranTech Solutions,1
+2027-01-01,Freedom Internet BV,Freedom Internet BV,1
+2027-01-01,"GENERAL COMMUNICATION, INC.","GENERAL COMMUNICATION, INC.",1
+2027-01-01,Gigabit Hosting Sdn Bhd,Gigabit Hosting Sdn Bhd,1
+2027-01-01,Globalconnect As,Globalconnect As,1
+2027-01-01,HZ Hosting Ltd,HZ Hosting Ltd,1
+2027-01-01,Hostkey B.v.,Hostkey B.v.,1
+2027-01-01,Hotwire Communications,Hotwire Communications,1
+2027-01-01,Hyperoptic Ltd,Hyperoptic Ltd,1
+2027-01-01,IP Volume inc,IP Volume inc,1
+2027-01-01,IP4ISP z.s.p.o,IP4ISP z.s.p.o,1
+2027-01-01,ITS Technology Group Limited,ITS Technology Group Limited,1
+2027-01-01,InSPire Net Ltd,InSPire Net Ltd,1
+2027-01-01,IncogNet LLC,IncogNet LLC,1
+2027-01-01,"Infinity Telecom, s.r.o.","Infinity Telecom, s.r.o.",1
+2027-01-01,Inovare-Prim SRL,Inovare-Prim SRL,1
+2027-01-01,Input Output Flood LLC,Input Output Flood LLC,1
+2027-01-01,Ip Park LLC,Ip Park LLC,1
+2027-01-01,Iway AG,Iway AG,1
+2027-01-01,JSC ER-Telecom Holding,JSC ER-Telecom Holding,1
+2027-01-01,JSC Kazakhtelecom,JSC Kazakhtelecom,1
+2027-01-01,KDDI CORPORATION,KDDI CORPORATION,1
+2027-01-01,KINX,KINX,1
+2027-01-01,KOSCOM,KOSCOM,1
+2027-01-01,Koinij LLC,Koinij LLC,1
+2027-01-01,Korbank S. A.,Korbank S. A.,1
+2027-01-01,LMAX Digital Group Limited,LMAX Digital Group Limited,1
+2027-01-01,Leaptel,Leaptel,1
+2027-01-01,LeaseWeb Netherlands B.V.,LeaseWeb Netherlands B.V.,1
+2027-01-01,Liga Hosting Ltd,Liga Hosting Ltd,1
+2027-01-01,Longmont Power & Communications,Longmont Power & Communications,1
+2027-01-01,MTS PJSC,MTS PJSC,1
+2027-01-01,Magyar Telekom Plc.,Magyar Telekom Plc.,1
+2027-01-01,Mass Response Service GmbH,Mass Response Service GmbH,1
+2027-01-01,Massachusetts Institute of Technology,Massachusetts Institute of Technology,1
+2027-01-01,"Matanuska Telecom Association, Incorporated","Matanuska Telecom Association, Incorporated",1
+2027-01-01,Metro Optic,Metro Optic,1
+2027-01-01,Metronet,Metronet,1
+2027-01-01,Mid Century Communications,Mid Century Communications,1
+2027-01-01,Millennium Telcom LLC,Millennium Telcom LLC,1
+2027-01-01,Monaco Telecom S.A.,Monaco Telecom S.A.,1
+2027-01-01,NETBOX LTD,NETBOX LTD,1
+2027-01-01,"NTT DOCOMO BUSINESS,Inc.","NTT DOCOMO BUSINESS,Inc.",1
+2027-01-01,"Namecheap, Inc.","Namecheap, Inc.",1
+2027-01-01,Next Layer Telekommunikationsdienstleistungs- und Beratungs GmbH,Next Layer Telekommunikationsdienstleistungs- und Beratungs GmbH,1
+2027-01-01,"Nos Comunicacoes, S.A.","Nos Comunicacoes, S.A.",1
+2027-01-01,Nuvera,Nuvera,1
+2027-01-01,"O2 Czech Republic, a.s.","O2 Czech Republic, a.s.",1
+2027-01-01,Obenet AB,Obenet AB,1
+2027-01-01,Omni Fiber,Omni Fiber,1
+2027-01-01,Orange Belgium SA,Orange Belgium SA,1
+2027-01-01,Orange Polska Spolka Akcyjna,Orange Polska Spolka Akcyjna,1
+2027-01-01,PenTeleData Inc.,PenTeleData Inc.,1
+2027-01-01,Pjsc tattelecom,Pjsc tattelecom,1
+2027-01-01,Planetary Networks GmbH,Planetary Networks GmbH,1
+2027-01-01,Proximus NV,Proximus NV,1
+2027-01-01,Pulse,Pulse,1
+2027-01-01,RCN,RCN,1
+2027-01-01,"Race Tech, LLC","Race Tech, LLC",1
+2027-01-01,Rainier Connect,Rainier Connect,1
+2027-01-01,ReliableSite.Net LLC,ReliableSite.Net LLC,1
+2027-01-01,RockawayX Infra s.r.o.,RockawayX Infra s.r.o.,1
+2027-01-01,Rostelecom,Rostelecom,1
+2027-01-01,Rotko Networks,Rotko Networks,1
+2027-01-01,SAKURA Internet Inc.,SAKURA Internet Inc.,1
+2027-01-01,"SALZBURG AG fur Energie, Verkehr und Telekommunikation","SALZBURG AG fur Energie, Verkehr und Telekommunikation",1
+2027-01-01,SOLLUTIUM EU Sp z.o.o.,SOLLUTIUM EU Sp z.o.o.,1
+2027-01-01,"STNet, Incorporated","STNet, Incorporated",1
+2027-01-01,"Sail Internet, Inc.","Sail Internet, Inc.",1
+2027-01-01,Scalaxy B.V.,Scalaxy B.V.,1
+2027-01-01,Scaleway SAS,Scaleway SAS,1
+2027-01-01,Servury,Servury,1
+2027-01-01,Shenandoah Cable Television LLC,Shenandoah Cable Television LLC,1
+2027-01-01,Societe Francaise Du Radiotelephone - SFR SA,Societe Francaise Du Radiotelephone - SFR SA,1
+2027-01-01,SoftBank Corp.,SoftBank Corp.,1
+2027-01-01,Sony Network Communications Inc.,Sony Network Communications Inc.,1
+2027-01-01,T-Mobile Austria GmbH,T-Mobile Austria GmbH,1
+2027-01-01,TDC Holding A/S,TDC Holding A/S,1
+2027-01-01,TDS TELECOM,TDS TELECOM,1
+2027-01-01,TELEFONICA BRASIL S.A,TELEFONICA BRASIL S.A,1
+2027-01-01,TELEKOM SRBIJA a.d.,TELEKOM SRBIJA a.d.,1
+2027-01-01,TIM,TIM,1
+2027-01-01,TM TECHNOLOGY SERVICES SDN. BHD.,TM TECHNOLOGY SERVICES SDN. BHD.,1
+2027-01-01,"TekSavvy Solutions, Inc.","TekSavvy Solutions, Inc.",1
+2027-01-01,Telefonica Germany,Telefonica Germany,1
+2027-01-01,Telekom Austria,Telekom Austria,1
+2027-01-01,"Telekom Slovenije, d.d.","Telekom Slovenije, d.d.",1
+2027-01-01,Telenor Sverige AB,Telenor Sverige AB,1
+2027-01-01,Telia Finland Oyj,Telia Finland Oyj,1
+2027-01-01,Telia Norge AS,Telia Norge AS,1
+2027-01-01,"Tencent Building, Kejizhongyi Avenue","Tencent Building, Kejizhongyi Avenue",1
+2027-01-01,Thomas Debie,Thomas Debie,1
+2027-01-01,Tier.Net Technologies LLC,Tier.Net Technologies LLC,1
+2027-01-01,Triple T Broadband Public Company Limited,Triple T Broadband Public Company Limited,1
+2027-01-01,Turk Telekom,Turk Telekom,1
+2027-01-01,Two Degrees Networks Limited,Two Degrees Networks Limited,1
+2027-01-01,UAB Atlantis Capital,UAB Atlantis Capital,1
+2027-01-01,UAB Bacloud,UAB Bacloud,1
+2027-01-01,UNINET,UNINET,1
+2027-01-01,US Internet Corp,US Internet Corp,1
+2027-01-01,Uniontel Ltd,Uniontel Ltd,1
+2027-01-01,VTX Services SA,VTX Services SA,1
+2027-01-01,Vedege SAS,Vedege SAS,1
+2027-01-01,Videotron Ltee,Videotron Ltee,1
+2027-01-01,Vivacom Bulgaria EAD,Vivacom Bulgaria EAD,1
+2027-01-01,Vodafone Libertel B.V.,Vodafone Libertel B.V.,1
+2027-01-01,Vodafone-panafon Hellenic Telecommunications Company SA,Vodafone-panafon Hellenic Telecommunications Company SA,1
+2027-01-01,Wholesale Services Provider,Wholesale Services Provider,1
+2027-01-01,WideOpenWest Finance LLC,WideOpenWest Finance LLC,1
+2027-01-01,Windstream Communications LLC,Windstream Communications LLC,1
+2027-01-01,Yadkin Valley Telephone,Yadkin Valley Telephone,1
+2027-01-01,Yandex.Cloud LLC,Yandex.Cloud LLC,1
+2027-01-01,"ZTV CO.,LTD","ZTV CO.,LTD",1
+2027-01-01,ecoLINK,ecoLINK,1
+2027-01-01,iCastCenter,iCastCenter,1
+2027-01-01,inexio Informationstechnologie und Telekommunikation Gmbh,inexio Informationstechnologie und Telekommunikation Gmbh,1
+2027-01-01,kabelplus GmbH,kabelplus GmbH,1
+2027-01-01,noris network AG,noris network AG,1
+2027-01-01,toob limited,toob limited,1
+2027-01-01,"tzulo, inc.","tzulo, inc.",1
+2027-01-01,velia.net,velia.net,1
